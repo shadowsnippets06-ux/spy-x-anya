@@ -1,32 +1,230 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4edff"><meta name="description" content="Spy x Anya — a little world of lavender skies, flowers, Anya Forger and Maomao.">
-<title>Spy x Anya ✿ A Little World</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4eaff">
+<meta name="description" content="A dreamy little Spy x Anya world in lavender, petals and anime magic.">
+<title>Spy × Anya — a little dreamy world</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#382b4d;--muted:#88799b;--purple:#9d78ca;--deep:#7652a6;--lilac:#e8dcfa;--cream:#fffaff;--pink:#f5ddec;--line:#eadff4}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 12% 8%,#f8e9f6 0,transparent 34%),radial-gradient(ellipse at 90% 35%,#e9ddff 0,transparent 32%),#fcf9ff;overflow-x:hidden}a{color:inherit;text-decoration:none}.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
-nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);width:min(920px,calc(100% - 32px));z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border:1px solid #ffffffc9;border-radius:99px;background:#fffaffc9;backdrop-filter:blur(18px);box-shadow:0 8px 30px #6f4c9412}.brand{font-weight:700;letter-spacing:.02em}.brand span{color:var(--purple)}.navlinks{display:flex;gap:24px;font-size:12px;color:var(--muted)}.navlinks a:hover{color:var(--deep)}.pfp{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid white;box-shadow:0 2px 12px #6f4c9430}
-.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:130px 22px 90px;position:relative;isolation:isolate}.hero:before{content:'';position:absolute;width:min(650px,90vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#eadcfb99,transparent 68%);z-index:-1;animation:breathe 7s ease-in-out infinite}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #e8d9f4;background:#fff9;padding:9px 15px;border-radius:99px;color:var(--deep);font-size:11px;letter-spacing:.13em;text-transform:uppercase}.eyebrow i{width:6px;height:6px;background:#bd91d9;border-radius:50%;box-shadow:0 0 0 5px #eadcf8}.hero h1{font:600 clamp(52px,9vw,104px)/.98 'Playfair Display',serif;letter-spacing:-.055em;margin:26px 0 18px}.hero h1 em{font-weight:500;color:var(--purple)}.hero p{max-width:490px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.9}.hero-actions{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{padding:13px 21px;border-radius:99px;font-size:12px;font-weight:700;transition:.25s}.btn.primary{background:var(--deep);color:white;box-shadow:0 10px 25px #7652a633}.btn.secondary{border:1px solid var(--line);background:#fff9}.btn:hover{transform:translateY(-3px)}.hero-art{margin:42px auto 0;display:flex;align-items:center;justify-content:center;gap:16px}.hero-art img{width:92px;height:92px;object-fit:cover;border-radius:30px;transform:rotate(-7deg);border:5px solid white;box-shadow:0 15px 45px #70528b25}.hero-art .seal{font:italic 16px 'Playfair Display';color:var(--deep);line-height:1.5}.scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.2em;color:#a796b8;text-transform:uppercase}.scroll:after{content:'';display:block;width:1px;height:28px;background:#cbb9dc;margin:10px auto 0}
-section{padding:105px 22px}.wrap{max-width:1040px;margin:auto}.section-head{text-align:center;margin-bottom:45px}.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--purple);font-weight:700}.section-head h2{font:600 clamp(34px,5vw,54px) 'Playfair Display';margin:12px 0}.section-head p{color:var(--muted);font-size:13px;line-height:1.8}.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.character{min-height:340px;border:1px solid #fff;background:linear-gradient(145deg,#fffdfd,#f4eafb);border-radius:28px;padding:30px;position:relative;overflow:hidden;box-shadow:0 15px 50px #74528a0b;transition:.35s}.character:hover{transform:translateY(-6px);box-shadow:0 22px 55px #74528a18}.character.mao{background:linear-gradient(145deg,#fffdf9,#f8e8ef)}.character .num{font-size:10px;letter-spacing:.2em;color:#aa96bb}.character h3{font:600 38px 'Playfair Display';margin:18px 0 8px}.character p{font-size:13px;line-height:1.8;color:var(--muted);max-width:290px}.character .tag{display:inline-block;margin-top:14px;padding:8px 12px;border-radius:99px;background:#fff9;border:1px solid #eadff4;color:var(--deep);font-size:10px}.orb{position:absolute;width:190px;height:190px;border-radius:50%;right:-35px;bottom:-40px;background:radial-gradient(circle at 35% 30%,#fff 0 3%,#ead8fa 4% 30%,#d5b8ef 70%,#c49cde);box-shadow:inset -15px -18px 30px #9e78b833,0 15px 40px #b08ac633}.mao .orb{background:radial-gradient(circle at 35% 30%,#fff 0 3%,#f6dce8 4% 30%,#e6b9d0 70%,#d99bbd)}.orb:before,.orb:after{content:'✿';position:absolute;color:#fff9;font-size:54px;top:35px;left:55px;transform:rotate(-18deg)}.orb:after{font-size:27px;top:100px;left:110px}
-.note{border-radius:28px;background:#f0e7fa;padding:38px;text-align:center;position:relative;overflow:hidden}.note h2{font:600 clamp(28px,4vw,42px) 'Playfair Display';margin:0 0 12px}.note p{font-size:13px;color:var(--muted);line-height:1.9;max-width:600px;margin:auto}.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}.tile{min-height:210px;border-radius:22px;background:linear-gradient(135deg,#eee2fa,#f8e7f0);display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid white}.tile:nth-child(2){background:linear-gradient(145deg,#f7e9f1,#eadcfb)}.tile:nth-child(3){background:linear-gradient(145deg,#e9e0fb,#fdf1f7)}.tile span{font:italic 20px 'Playfair Display';color:#7652a6;text-align:center;padding:20px}.tile b{position:absolute;font-size:70px;opacity:.13;right:10px;bottom:-20px}
-footer{text-align:center;padding:42px 20px 55px;color:#a392b2;font-size:11px}footer strong{color:var(--deep)}.petal{position:fixed;top:-30px;z-index:15;pointer-events:none;color:#c5a1df;text-shadow:0 3px 10px #b28ac544;animation:fall linear forwards}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:0}}@keyframes breathe{50%{transform:scale(1.07);opacity:.7}}@media(max-width:650px){nav{top:10px;padding:9px 12px}.navlinks{gap:12px;font-size:10px}.navlinks a:nth-child(3){display:none}.pfp{width:32px;height:32px}.hero{padding-top:120px}.hero p{font-size:13px}.hero-art img{width:76px;height:76px}.cards{grid-template-columns:1fr}.character{min-height:300px;padding:25px}.gallery{grid-template-columns:1fr 1fr}.tile:first-child{grid-column:span 2;min-height:180px}.tile{min-height:145px}section{padding:76px 18px}.note{padding:30px 22px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+:root{--ink:#342644;--muted:#857795;--purple:#8f68bd;--deep:#69458f;--lav:#eee3fb;--pink:#f8e5f0;--paper:#fffaff;--line:#e8dcef;--green:#dfeee1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:#fbf8ff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 8% 12%,#f7e4f1 0,transparent 28%),radial-gradient(ellipse at 86% 18%,#e9ddff 0,transparent 32%),radial-gradient(ellipse at 60% 85%,#f2e9ff 0,transparent 34%),#fcfaff}
+body:after{content:"";position:fixed;inset:0;z-index:8;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.site-nav{position:fixed;z-index:30;top:16px;left:50%;transform:translateX(-50%);width:min(1120px,calc(100% - 34px));display:flex;align-items:center;justify-content:space-between;padding:10px 14px 10px 18px;border:1px solid #fff;background:#fffbffdc;backdrop-filter:blur(18px);border-radius:22px;box-shadow:0 12px 38px #75579512}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.04em}
+.brand img{width:34px;height:34px;border-radius:12px;object-fit:cover;border:2px solid white}
+.brand span{font-size:14px}.brand i{font-style:normal;color:var(--purple)}
+.nav-links{display:flex;gap:26px;align-items:center;font-size:11px;font-weight:700;color:#81718f;letter-spacing:.04em}
+.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--deep)}
+.nav-pill{background:var(--deep);color:white;padding:11px 16px;border-radius:14px;font-size:10px;font-weight:800;box-shadow:0 8px 18px #69458f30}
+.hero{min-height:780px;min-height:100svh;max-width:1440px;margin:auto;padding:135px 7vw 80px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;position:relative}
+.hero-copy{position:relative;z-index:2;max-width:570px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #e8d8f2;background:#fff9;padding:9px 14px;border-radius:99px;color:var(--deep);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow b{width:7px;height:7px;border-radius:50%;background:#c18bca;box-shadow:0 0 0 5px #f1e2f5}
+h1{font:600 clamp(58px,8vw,112px)/.92 'Playfair Display',serif;letter-spacing:-.065em;margin:27px 0 22px}
+h1 em{color:var(--purple);font-weight:500}
+.hero-copy>p{max-width:470px;color:var(--muted);font-size:14px;line-height:2;margin:0}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 19px;border-radius:14px;font-size:11px;font-weight:800;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-4px)}
+.btn-main{background:var(--deep);color:white;box-shadow:0 12px 25px #69458f30}
+.btn-soft{background:#fff9;border:1px solid var(--line);color:var(--deep)}
+.hero-meta{display:flex;align-items:center;gap:12px;margin-top:42px;color:#9a8aa7;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero-meta:before{content:"";width:38px;height:1px;background:#cdb9db}
+.hero-art{height:min(590px,68vw);min-height:420px;position:relative;display:grid;place-items:center}
+.art-halo{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#eadcfb 0 40%,#f7eafa 62%,transparent 72%);animation:halo 8s ease-in-out infinite}
+.art-ring{position:absolute;width:92%;aspect-ratio:1;border:1px dashed #cdb6e0;border-radius:50%;animation:spin 65s linear infinite}
+.art-ring:before,.art-ring:after{content:"✿";position:absolute;color:#c18bca;font-size:25px;background:#fcf8ff;padding:4px}
+.art-ring:before{top:12%;left:13%}.art-ring:after{right:9%;bottom:18%;font-size:19px}
+.main-pfp{position:absolute;width:42%;aspect-ratio:1;object-fit:cover;border-radius:38% 42% 35% 45%;border:9px solid #fff;box-shadow:0 22px 65px #71528d35;z-index:3;transform:rotate(-5deg)}
+.character-cutout{position:absolute;z-index:4;object-fit:contain;filter:drop-shadow(0 18px 18px #75579525)}
+.anya-cutout{height:88%;width:58%;left:1%;bottom:-1%;object-position:bottom}
+.mao-cutout{height:78%;width:49%;right:-1%;bottom:1%;object-position:bottom}
+.sticker{position:absolute;z-index:5;background:#fffdfd;border:1px solid #fff;border-radius:18px;padding:11px 15px;box-shadow:0 12px 28px #73518c18;font-size:10px;font-weight:800;color:var(--deep);transform:rotate(5deg)}
+.sticker.one{top:13%;right:1%}.sticker.two{bottom:13%;left:0;transform:rotate(-7deg);background:#fff3f8}
+.sticker small{display:block;color:#a28daf;font-weight:600;margin-top:4px;font-size:8px;letter-spacing:.1em}
+.hero-scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#a897b5;text-align:center}
+.hero-scroll:after{content:"";display:block;width:1px;height:32px;background:#cbb7db;margin:10px auto 0}
+.ticker{overflow:hidden;border-top:1px solid #eee4f4;border-bottom:1px solid #eee4f4;background:#fff8;padding:14px 0;white-space:nowrap}
+.ticker-track{display:inline-flex;gap:35px;min-width:max-content;animation:marquee 34s linear infinite;color:#987cb1;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.ticker-track span{display:inline-flex;align-items:center;gap:35px}.ticker-track b{font-size:17px;color:#d5a6ce}
+section{padding:105px 7vw}
+.wrap{max-width:1160px;margin:auto}
+.section-top{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}
+.kicker{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--purple)}
+.section-top h2,.center-head h2{font:600 clamp(38px,5vw,64px)/1 'Playfair Display',serif;letter-spacing:-.045em;margin:12px 0 0}
+.section-top p{max-width:330px;margin:0;color:var(--muted);font-size:12px;line-height:1.9}
+.center-head{text-align:center;margin:0 auto 48px;max-width:650px}
+.center-head p{color:var(--muted);font-size:12px;line-height:1.9;margin:16px auto 0;max-width:470px}
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+.intro-photo{min-height:440px;border-radius:30px;position:relative;overflow:hidden;background:linear-gradient(145deg,#f4e8fb,#f9e8f1);border:1px solid white;box-shadow:0 18px 55px #7557950c}
+.intro-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom;padding:20px 8% 0;filter:drop-shadow(0 12px 14px #75579518)}
+.photo-label{position:absolute;left:22px;top:22px;background:#fffdf1e8;padding:9px 13px;border-radius:12px;font-size:9px;font-weight:800;letter-spacing:.12em;color:#9c76b3}
+.intro-note{border-radius:30px;padding:clamp(28px,5vw,55px);background:#fffdfd;border:1px solid white;box-shadow:0 18px 55px #7557950c;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.intro-note:after{content:"❀";position:absolute;right:-15px;bottom:-65px;font-size:220px;color:#f1e5f7;line-height:1;pointer-events:none}
+.quote-mark{font:italic 70px 'Playfair Display';color:#c49ad0;line-height:.6}
+.intro-note h3{font:600 clamp(27px,3.2vw,42px)/1.12 'Playfair Display';margin:22px 0 16px;position:relative;z-index:1}
+.intro-note p{color:var(--muted);font-size:12px;line-height:2;max-width:410px;position:relative;z-index:1}
+.signature{margin-top:25px;color:var(--purple);font:italic 17px 'Playfair Display';position:relative;z-index:1}
+.characters{background:linear-gradient(180deg,transparent,#f6effb 22%,#f6effb 82%,transparent)}
+.character-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.character-card{min-height:520px;border-radius:30px;position:relative;overflow:hidden;border:1px solid #fff;background:linear-gradient(145deg,#f8e8f3,#efe4fb);box-shadow:0 20px 60px #72538c10;isolation:isolate}
+.character-card.maomao{background:linear-gradient(145deg,#f1e9fb,#e4f0e6)}
+.character-card:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;right:-80px;top:40px;background:#fff7;z-index:-1}
+.character-card img{position:absolute;height:92%;width:64%;right:0;bottom:-1%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 18px 18px #6e4f8825);transition:transform .5s}
+.character-card:hover img{transform:translateY(-9px) scale(1.025)}
+.character-info{position:absolute;z-index:2;left:34px;top:38px;max-width:48%}
+.character-no{font-size:9px;letter-spacing:.2em;font-weight:800;color:#a08caf}
+.character-info h3{font:600 clamp(32px,4vw,49px)/1 'Playfair Display';margin:18px 0 12px;letter-spacing:-.04em}
+.character-info p{color:#82738f;font-size:11px;line-height:1.9}
+.character-tag{display:inline-block;margin-top:14px;padding:9px 12px;border-radius:99px;background:#fff9;border:1px solid #fff;font-size:9px;font-weight:800;color:var(--deep)}
+.card-flower{position:absolute;left:28px;bottom:23px;font-size:24px;color:#bd96cf;opacity:.7}
+.mini-label{position:absolute;right:22px;top:20px;border:1px solid #ffffffb0;background:#ffffff85;backdrop-filter:blur(8px);padding:9px 12px;border-radius:99px;font-size:8px;font-weight:800;letter-spacing:.12em;color:#80639a}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:15px}
+.gallery-card{height:300px;border-radius:24px;overflow:hidden;position:relative;border:1px solid white;background:#f2e7fa}
+.gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery-card:hover img{transform:scale(1.06)}
+.gallery-card:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#39254d8c)}
+.gallery-caption{position:absolute;z-index:2;left:20px;bottom:19px;color:white;font:italic 20px 'Playfair Display'}
+.gallery-card.text-card{display:grid;place-items:center;background:linear-gradient(145deg,#f5e4f2,#e9def9);padding:25px;text-align:center}
+.text-card:after{display:none}.text-card .bigflower{font-size:64px;color:#c49ad0}.text-card p{font:italic 23px/1.4 'Playfair Display';color:#75548e;margin:12px 0 0}
+.end-note{border-radius:32px;padding:65px 25px;text-align:center;background:linear-gradient(120deg,#eee2fa,#f9e9f1);border:1px solid white;position:relative;overflow:hidden}
+.end-note:before,.end-note:after{content:"✿";position:absolute;color:#fff8;font-size:130px;top:-35px;left:5%}
+.end-note:after{left:auto;right:5%;top:auto;bottom:-55px;font-size:160px}
+.end-note h2{font:600 clamp(34px,5vw,58px)/1.1 'Playfair Display';margin:0 0 15px}
+.end-note p{max-width:480px;margin:0 auto;color:#857394;font-size:12px;line-height:2}
+.end-note .btn{margin-top:24px}
+footer{text-align:center;padding:35px 20px 50px;color:#a08eae;font-size:10px;letter-spacing:.05em}
+footer b{color:var(--purple)}
+.petal{position:fixed;top:-28px;left:0;z-index:20;pointer-events:none;color:#c59bd5;text-shadow:0 4px 10px #aa7ec044;animation:fall linear forwards;will-change:transform,opacity}
+.spark{position:fixed;z-index:19;pointer-events:none;color:#c49ad0;animation:pop .65s ease-out forwards;will-change:transform,opacity}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+@keyframes fall{to{transform:translate3d(var(--drift),108vh,0) rotate(460deg);opacity:0}}
+@keyframes pop{to{transform:translateY(-18px) scale(.2) rotate(45deg);opacity:0}}
+@keyframes halo{50%{transform:scale(1.05);opacity:.8}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;padding:125px 7vw 85px;gap:0;text-align:center}
+ .hero-copy{margin:auto}.hero-copy>p{margin:auto}.hero-actions,.hero-meta{justify-content:center}
+ .hero-art{height:480px;min-height:0;width:min(100%,550px);margin:8px auto 0}
+ .section-top{display:block}.section-top p{margin-top:15px}
+ .intro-grid{grid-template-columns:1fr}.intro-photo{min-height:390px}
+ .character-card{min-height:450px}.character-info{left:22px;top:28px}.character-card img{width:70%;height:85%}
+ .gallery{grid-template-columns:1fr 1fr}.gallery-card:first-child{grid-column:span 2}
+}
+@media(max-width:540px){
+ .site-nav{top:9px;width:calc(100% - 18px);padding:8px 9px 8px 12px;border-radius:17px}
+ .brand img{width:29px;height:29px;border-radius:10px}.brand span{font-size:12px}
+ .nav-links{gap:12px;font-size:9px}.nav-links a:nth-child(2){display:none}.nav-pill{padding:9px 11px;font-size:9px}
+ .hero{padding:115px 6vw 78px;min-height:auto}.hero-art{height:370px;margin-top:24px}
+ h1{font-size:clamp(54px,16vw,78px)}.hero-copy>p{font-size:12px}
+ .main-pfp{width:39%;border-width:6px}.anya-cutout{height:83%;width:59%}.mao-cutout{height:72%;width:48%}
+ .sticker{padding:8px 10px;font-size:9px}.sticker.one{right:0;top:11%}.sticker.two{bottom:8%;left:0}
+ section{padding:75px 6vw}.section-top h2,.center-head h2{font-size:40px}
+ .intro-photo{min-height:320px}.intro-note{padding:29px 25px}
+ .character-grid{grid-template-columns:1fr;gap:15px}.character-card{min-height:420px}
+ .character-info{max-width:48%}.character-info h3{font-size:36px}.character-info p{font-size:10px}
+ .gallery{gap:9px}.gallery-card{height:205px;border-radius:17px}.gallery-card:first-child{height:230px}
+ .gallery-caption{left:13px;bottom:13px;font-size:17px}
+ .end-note{padding:48px 22px}.end-note:before{left:-10%;font-size:90px}.end-note:after{right:-10%;font-size:110px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}
+ .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
-<body><div class="grain"></div>
-<nav><a class="brand" href="#home">spy <span>✿</span> anya</a><div class="navlinks"><a href="#story">The world</a><a href="#duo">The duo</a><a href="#moments">Little moments</a></div><img class="pfp" src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt="Spy x Anya profile"></nav>
+<body>
+<nav class="site-nav">
+ <a class="brand" href="#home"><img src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt=""><span>SPY <i>✿</i> ANYA</span></a>
+ <div class="nav-links"><a href="#about">THE WORLD</a><a href="#characters">CHARACTERS</a><a href="#gallery">MOODBOARD</a></div>
+ <a class="nav-pill" href="#characters">EXPLORE ✧</a>
+</nav>
 <main>
-<section class="hero" id="home"><div><div class="eyebrow"><i></i> a tiny universe of lovely things</div><h1>Soft hearts,<br><em>sweet chaos.</em></h1><p>Welcome to my little corner of the internet — where lavender skies, blooming flowers and two unforgettable worlds meet.</p><div class="hero-actions"><a class="btn primary" href="#duo">Step inside ✿</a><a class="btn secondary" href="#story">Explore the story</a></div><div class="hero-art"><img src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt="Spy x Anya avatar"><div class="seal">made of petals<br>and daydreams ♡</div></div></div><div class="scroll">scroll to bloom</div></section>
-<section id="story"><div class="wrap reveal"><div class="section-head"><div class="kicker">✿ a little introduction ✿</div><h2>Where magic feels like home</h2><p>A soft, playful space inspired by the characters and stories that make ordinary days feel special.</p></div><div class="note"><h2>“Every little detail holds a bit of magic.”</h2><p>Take your time, wander around, and let the tiny details find you. This page is a love letter to imagination, friendship and all things beautifully whimsical.</p></div></div></section>
-<section id="duo"><div class="wrap"><div class="section-head reveal"><div class="kicker">two worlds, one lovely vibe</div><h2>The iconic little duo</h2><p>Two very different energies, equally impossible not to adore.</p></div><div class="cards"><article class="character reveal"><div class="num">01 / THE TELEPATH</div><h3>Anya Forger</h3><p>A bright little spark with a huge heart, curious eyes and a talent for turning every day into an adventure.</p><span class="tag">peanuts · pink skies · mischief</span><div class="orb" aria-hidden="true"></div></article><article class="character mao reveal"><div class="num">02 / THE APOTHECARY</div><h3>Maomao</h3><p>Quietly clever, endlessly curious and always following the clues. A little mystery wrapped in calm confidence.</p><span class="tag">herbs · jade tones · mystery</span><div class="orb" aria-hidden="true"></div></article></div></div></section>
-<section id="moments"><div class="wrap"><div class="section-head reveal"><div class="kicker">collected with love</div><h2>Little moments</h2><p>Petals in the breeze, soft colors and a little bit of anime magic.</p></div><div class="gallery"><div class="tile reveal"><span>in a field of flowers,<br>be your own kind of bloom</span><b>✿</b></div><div class="tile reveal"><span>tiny joys<br>♡</span><b>❀</b></div><div class="tile reveal"><span>stay curious<br>☾</span><b>✧</b></div></div></div></section>
-</main><footer>made with <strong>♡</strong> and a little lavender magic · <span id="year"></span></footer>
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow"><b></b> a little world of wonder</div>
+  <h1>Made of<br><em>magic & petals.</em></h1>
+  <p>A dreamy little corner inspired by soft lavender skies, curious minds, tiny adventures and the lovely chaos of Anya and Maomao.</p>
+  <div class="hero-actions"><a class="btn btn-main" href="#about">ENTER THE WORLD <span>↗</span></a><a class="btn btn-soft" href="#gallery">VIEW THE MOODBOARD ✿</a></div>
+  <div class="hero-meta">a soft place for lovely things · est. with love</div>
+ </div>
+ <div class="hero-art" aria-label="Anya and Maomao character artwork">
+  <div class="art-halo"></div><div class="art-ring"></div>
+  <img class="main-pfp" src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt="Spy x Anya profile picture">
+  <img class="character-cutout anya-cutout" src="https://cdn.neoapo.com/images/character/35818/fe3085c87e73b0dbb2dbdc4d9e1b2748.webp" alt="Anya Forger">
+  <img class="character-cutout mao-cutout" src="https://kusuriyanohitorigoto.jp/season2/assets/img/character/character1_main.png" alt="Maomao">
+  <div class="sticker one">♡ made of daydreams<small>SOFT · SWEET · A LITTLE CHAOTIC</small></div>
+  <div class="sticker two">✧ just one more episode<small>ANIME MOOD ON</small></div>
+ </div>
+ <div class="hero-scroll">SCROLL TO BLOOM</div>
+</section>
+<div class="ticker"><div class="ticker-track"><span>lavender dreams <b>✿</b> little adventures <b>♡</b> anime magic <b>✧</b> soft days <b>❀</b> curious hearts <b>☾</b></span><span>lavender dreams <b>✿</b> little adventures <b>♡</b> anime magic <b>✧</b> soft days <b>❀</b> curious hearts <b>☾</b></span></div></div>
+<section id="about">
+ <div class="wrap">
+  <div class="section-top reveal"><div><div class="kicker">✿ 01 — THE LITTLE UNIVERSE</div><h2>A world with its<br>own kind of magic.</h2></div><p>Pastel details, dreamy textures and tiny surprises — a little website that feels like opening a pretty scrapbook.</p></div>
+  <div class="intro-grid">
+   <div class="intro-photo reveal"><span class="photo-label">A LITTLE DAYDREAM ✧</span><img src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt="Featured Spy x Anya artwork"></div>
+   <div class="intro-note reveal"><div class="quote-mark">“</div><h3>Some worlds are too lovely to visit only once.</h3><p>So here's a tiny place to pause, explore, and get lost in the little details. A mix of sweetness, mystery, laughter and all the colors in between.</p><div class="signature">with a little sparkle, always ♡</div></div>
+  </div>
+ </div>
+</section>
+<section class="characters" id="characters">
+ <div class="wrap">
+  <div class="center-head reveal"><div class="kicker">✿ 02 — THE FAVORITES</div><h2>Two different kinds<br>of adorable chaos.</h2><p>A little pink-haired mind reader and a clever apothecary — two characters, two moods, one dreamy universe.</p></div>
+  <div class="character-grid">
+   <article class="character-card reveal"><span class="mini-label">SPY × FAMILY</span><div class="character-info"><div class="character-no">01 / THE TELEPATH</div><h3>Anya<br>Forger</h3><p>Big reactions, bigger imagination, and a heart that makes every little adventure brighter.</p><span class="character-tag">PEANUTS · PINK · MISCHIEF</span></div><img src="https://cdn.neoapo.com/images/character/35818/fe3085c87e73b0dbb2dbdc4d9e1b2748.webp" alt="Anya Forger character art"><span class="card-flower">✿</span></article>
+   <article class="character-card maomao reveal"><span class="mini-label">THE APOTHECARY DIARIES</span><div class="character-info"><div class="character-no">02 / THE APOTHECARY</div><h3>Mao<br>mao</h3><p>Quietly clever, endlessly curious, and always finding the answer hidden in the smallest details.</p><span class="character-tag">HERBS · JADE · MYSTERY</span></div><img src="https://kusuriyanohitorigoto.jp/season2/assets/img/character/character1_main.png" alt="Maomao character art"><span class="card-flower">❀</span></article>
+  </div>
+ </div>
+</section>
+<section id="gallery">
+ <div class="wrap">
+  <div class="section-top reveal"><div><div class="kicker">✿ 03 — THE MOODBOARD</div><h2>Little things<br>that feel like magic.</h2></div><p>A scrapbook of soft colors, flower-filled moments and the characters that make this little world feel alive.</p></div>
+  <div class="gallery">
+   <div class="gallery-card reveal"><img src="https://kusuriyanohitorigoto.jp/season1/assets/img/top/chara/chara1_img.png" alt="Maomao character expressions"><div class="gallery-caption">a curious little soul ♡</div></div>
+   <div class="gallery-card text-card reveal"><div><div class="bigflower">✿</div><p>Bloom at<br>your own pace.</p></div></div>
+   <div class="gallery-card reveal"><img src="https://assets.st-note.com/production/uploads/images/123318491/picture_pc_fbcd90664565977f2c1fe08610ac2041.png" alt="Anya Forger character art"><div class="gallery-caption">tiny chaos, big heart</div></div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap"><div class="end-note reveal"><div class="kicker">✧ THANK YOU FOR WANDERING ✧</div><h2>Stay soft.<br>Stay a little magical.</h2><p>May your days have the prettiest little surprises, the coziest colors and a reason to smile.</p><a class="btn btn-main" href="#home">BACK TO THE TOP ↑</a></div></div>
+</section>
+</main>
+<footer>made with <b>♡</b>, lavender skies & a little bit of anime magic</footer>
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!reduced){const symbols=['✿','✧','❀','♡','·'];let last=0;function petal(x,y){const el=document.createElement('span');el.className='petal';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=x+'px';el.style.top=y+'px';el.style.fontSize=(10+Math.random()*13)+'px';el.style.setProperty('--drift',(Math.random()*150-75)+'px');el.style.animationDuration=(5+Math.random()*4)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),9500)}window.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const now=Date.now();if(now-last>100){petal(e.clientX,e.clientY);last=now}},{passive:true});let count=0;window.addEventListener('scroll',()=>{if(count++%5===0)petal(Math.random()*innerWidth,0)},{passive:true});}
-const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script></body></html>
+(()=> {
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const items=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target)}}),{threshold:.12});
+  items.forEach(item=>observer.observe(item));
+ }else{items.forEach(item=>item.classList.add('in'))}
+ if(reduce)return;
+ const symbols=['✿','✧','❀','♡'];
+ let last=0,scrollTick=0;
+ function makePetal(x,y){
+  const el=document.createElement('span');el.className='petal';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=x+'px';el.style.top=y+'px';el.style.fontSize=(10+Math.random()*9)+'px';
+  el.style.setProperty('--drift',(Math.random()*100-50)+'px');el.style.animationDuration=(5+Math.random()*2)+'s';
+  document.body.appendChild(el);window.setTimeout(()=>el.remove(),7500);
+ }
+ if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+  window.addEventListener('pointermove',event=>{const now=performance.now();if(now-last>180){makePetal(event.clientX,event.clientY);last=now}},{passive:true});
+ }
+ window.addEventListener('scroll',()=>{if(scrollTick++%9===0)makePetal(Math.random()*window.innerWidth,-12)},{passive:true});
+})();
+</script>
+</body>
+</html>
