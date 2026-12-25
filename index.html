@@ -133,11 +133,22 @@ footer b{color:var(--purple)}
  .character-card{min-height:450px}.character-info{left:22px;top:28px}.character-card img{width:70%;height:85%}
  .gallery{grid-template-columns:1fr 1fr}.gallery-card:first-child{grid-column:span 2}.social-grid{grid-template-columns:1fr}
 }
+@media(max-width:800px){
+ body:after{opacity:.06}
+ .site-nav{backdrop-filter:blur(10px)}
+ .art-ring{animation:none}
+ .ticker-track{animation-duration:50s}
+ .character-card img,.character-cutout{filter:none}
+}
 @media(max-width:540px){
  .site-nav{top:9px;width:calc(100% - 18px);padding:8px 9px 8px 12px;border-radius:17px}
  .brand img{width:29px;height:29px;border-radius:10px}.brand span{font-size:12px}
  .nav-links{gap:12px;font-size:9px}.nav-links a:nth-child(2){display:none}.nav-pill{padding:9px 11px;font-size:9px}
  .hero{padding:115px 6vw 78px;min-height:auto}.hero-art{height:370px;margin-top:24px}
+ .site-nav{gap:8px}.nav-links{min-width:0;flex:1;justify-content:flex-end}.nav-links a:nth-child(3){display:none}
+ .hero-art{max-width:100%;overflow:clip}.sticker{max-width:46vw}
+ .intro-photo img{padding:12px 5% 0}
+ .gallery-card img{will-change:auto}
  h1{font-size:clamp(54px,16vw,78px)}.hero-copy>p{font-size:12px}
  .main-pfp{width:39%;border-width:6px}.anya-cutout{height:83%;width:59%}.mao-cutout{height:72%;width:48%}
  .sticker{padding:8px 10px;font-size:9px}.sticker.one{right:0;top:11%}.sticker.two{bottom:8%;left:0}
@@ -157,7 +168,7 @@ footer b{color:var(--purple)}
 </head>
 <body>
 <nav class="site-nav">
- <a class="brand" href="#home"><img src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt=""><span>SPY <i>✿</i> ANYA</span></a>
+ <a class="brand" href="#home"><img src="https://i.pinimg.com/736x/2d/df/96/2ddf96b91898bc32b9afd860f995657f.jpg" alt=""><span>SPY <i>✿</i> ANYA</span></a>
  <div class="nav-links"><a href="#about">THE WORLD</a><a href="#characters">CHARACTERS</a><a href="#gallery">MOODBOARD</a><a href="#connect">CONNECT</a></div>
  <a class="nav-pill" href="#characters">EXPLORE ✧</a>
 </nav>
@@ -172,7 +183,7 @@ footer b{color:var(--purple)}
  </div>
  <div class="hero-art" aria-label="Anya and Maomao character artwork">
   <div class="art-halo"></div><div class="art-ring"></div>
-  <img class="main-pfp" src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt="Spy x Anya profile picture">
+  <img class="main-pfp" src="https://i.pinimg.com/736x/2d/df/96/2ddf96b91898bc32b9afd860f995657f.jpg" alt="Spy x Anya profile picture">
   <img class="character-cutout anya-cutout" src="https://cdn.neoapo.com/images/character/35818/fe3085c87e73b0dbb2dbdc4d9e1b2748.webp" alt="Anya Forger">
   <img class="character-cutout mao-cutout" src="https://kusuriyanohitorigoto.jp/season2/assets/img/character/character1_main.png" alt="Maomao">
   <div class="sticker one">♡ made of daydreams<small>SOFT · SWEET · A LITTLE CHAOTIC</small></div>
@@ -185,7 +196,7 @@ footer b{color:var(--purple)}
  <div class="wrap">
   <div class="section-top reveal"><div><div class="kicker">✿ 01 — THE LITTLE UNIVERSE</div><h2>A world with its<br>own kind of magic.</h2></div><p>Pastel details, dreamy textures and tiny surprises — a little website that feels like opening a pretty scrapbook.</p></div>
   <div class="intro-grid">
-   <div class="intro-photo reveal"><span class="photo-label">A LITTLE DAYDREAM ✧</span><img src="https://i.pinimg.com/736x/e3/a0/f0/e3a0f087ce5c5f08cfc45c69408fc560.jpg" alt="Featured Spy x Anya artwork"></div>
+   <div class="intro-photo reveal"><span class="photo-label">A LITTLE DAYDREAM ✧</span><img src="https://i.pinimg.com/736x/2d/df/96/2ddf96b91898bc32b9afd860f995657f.jpg" alt="Spy x Anya profile picture" loading="lazy" decoding="async"></div>
    <div class="intro-note reveal"><div class="quote-mark">“</div><h3>Some worlds are too lovely to visit only once.</h3><p>So here's a tiny place to pause, explore, and get lost in the little details. A mix of sweetness, mystery, laughter and all the colors in between.</p><div class="signature">with a little sparkle, always ♡</div></div>
   </div>
  </div>
@@ -194,8 +205,8 @@ footer b{color:var(--purple)}
  <div class="wrap">
   <div class="center-head reveal"><div class="kicker">✿ 02 — THE FAVORITES</div><h2>Two different kinds<br>of adorable chaos.</h2><p>A little pink-haired mind reader and a clever apothecary — two characters, two moods, one dreamy universe.</p></div>
   <div class="character-grid">
-   <article class="character-card reveal"><span class="mini-label">SPY × FAMILY</span><div class="character-info"><div class="character-no">01 / THE TELEPATH</div><h3>Anya<br>Forger</h3><p>Big reactions, bigger imagination, and a heart that makes every little adventure brighter.</p><span class="character-tag">PEANUTS · PINK · MISCHIEF</span></div><img src="https://cdn.neoapo.com/images/character/35818/fe3085c87e73b0dbb2dbdc4d9e1b2748.webp" alt="Anya Forger character art"><span class="card-flower">✿</span></article>
-   <article class="character-card maomao reveal"><span class="mini-label">THE APOTHECARY DIARIES</span><div class="character-info"><div class="character-no">02 / THE APOTHECARY</div><h3>Mao<br>mao</h3><p>Quietly clever, endlessly curious, and always finding the answer hidden in the smallest details.</p><span class="character-tag">HERBS · JADE · MYSTERY</span></div><img src="https://kusuriyanohitorigoto.jp/season2/assets/img/character/character1_main.png" alt="Maomao character art"><span class="card-flower">❀</span></article>
+   <article class="character-card reveal"><span class="mini-label">SPY × FAMILY</span><div class="character-info"><div class="character-no">01 / THE TELEPATH</div><h3>Anya<br>Forger</h3><p>Big reactions, bigger imagination, and a heart that makes every little adventure brighter.</p><span class="character-tag">PEANUTS · PINK · MISCHIEF</span></div><img src="https://cdn.neoapo.com/images/character/35818/fe3085c87e73b0dbb2dbdc4d9e1b2748.webp" alt="Anya Forger character art" loading="lazy" decoding="async"><span class="card-flower">✿</span></article>
+   <article class="character-card maomao reveal"><span class="mini-label">THE APOTHECARY DIARIES</span><div class="character-info"><div class="character-no">02 / THE APOTHECARY</div><h3>Mao<br>mao</h3><p>Quietly clever, endlessly curious, and always finding the answer hidden in the smallest details.</p><span class="character-tag">HERBS · JADE · MYSTERY</span></div><img src="https://kusuriyanohitorigoto.jp/season2/assets/img/character/character1_main.png" alt="Maomao character art" loading="lazy" decoding="async"><span class="card-flower">❀</span></article>
   </div>
  </div>
 </section>
@@ -203,9 +214,9 @@ footer b{color:var(--purple)}
  <div class="wrap">
   <div class="section-top reveal"><div><div class="kicker">✿ 03 — THE MOODBOARD</div><h2>Little things<br>that feel like magic.</h2></div><p>A scrapbook of soft colors, flower-filled moments and the characters that make this little world feel alive.</p></div>
   <div class="gallery">
-   <div class="gallery-card reveal"><img src="https://kusuriyanohitorigoto.jp/season1/assets/img/top/chara/chara1_img.png" alt="Maomao character expressions"><div class="gallery-caption">a curious little soul ♡</div></div>
+   <div class="gallery-card reveal"><img src="https://kusuriyanohitorigoto.jp/season1/assets/img/top/chara/chara1_img.png" alt="Maomao character expressions" loading="lazy" decoding="async"><div class="gallery-caption">a curious little soul ♡</div></div>
    <div class="gallery-card text-card reveal"><div><div class="bigflower">✿</div><p>Bloom at<br>your own pace.</p></div></div>
-   <div class="gallery-card reveal"><img src="https://assets.st-note.com/production/uploads/images/123318491/picture_pc_fbcd90664565977f2c1fe08610ac2041.png" alt="Anya Forger character art"><div class="gallery-caption">tiny chaos, big heart</div></div>
+   <div class="gallery-card reveal"><img src="https://assets.st-note.com/production/uploads/images/123318491/picture_pc_fbcd90664565977f2c1fe08610ac2041.png" alt="Anya Forger character art" loading="lazy" decoding="async"><div class="gallery-caption">tiny chaos, big heart</div></div>
   </div>
  </div>
 </section>
@@ -231,10 +242,12 @@ footer b{color:var(--purple)}
   el.style.setProperty('--drift',(Math.random()*100-50)+'px');el.style.animationDuration=(5+Math.random()*2)+'s';
   document.body.appendChild(el);window.setTimeout(()=>el.remove(),7500);
  }
- if(window.matchMedia('(hover:hover) and (pointer:fine)').matches){
-  window.addEventListener('pointermove',event=>{const now=performance.now();if(now-last>180){makePetal(event.clientX,event.clientY);last=now}},{passive:true});
+ const finePointer=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+ if(finePointer){
+  window.addEventListener('pointermove',event=>{const now=performance.now();if(now-last>260){makePetal(event.clientX,event.clientY);last=now}},{passive:true});
+  window.addEventListener('scroll',()=>{if(scrollTick++%24===0)makePetal(Math.random()*window.innerWidth,-12)},{passive:true});
  }
- window.addEventListener('scroll',()=>{if(scrollTick++%9===0)makePetal(Math.random()*window.innerWidth,-12)},{passive:true});
+
 })();
 </script>
 </body>
